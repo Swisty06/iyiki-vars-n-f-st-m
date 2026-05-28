@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ecrin'e Özel ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <div class="container" id="mainBox">
+        
+        <div id="questionSection">
+            <h1 id="questionText">Beni ne kadar seviyorsun Ecrin? 🤔</h1>
+            <div class="btn-group" id="btnGroup">
+                <button id="btn-cok" onclick="askOlcerPenceresineGec()">Çoook! ❤️</button>
+                <button id="btn-az">Az 🥺</button>
+            </div>
+        </div>
+
+        <div id="loveMeterSection" class="hidden">
+            <h2 class="meter-instruction">Butona Basılı Tutarak Kalbimi Doldur! 👇</h2>
+            
+            <div class="meter-heart-wrapper">
+                <div class="meter-heart" id="meterHeart">❤️</div>
+                <div class="meter-percent" id="meterPercent">0%</div>
+            </div>
+            
+            <div class="meter-status" id="meterStatus">Bırakırsan azalır... 🤫</div>
+            
+            <button id="btn-hold">AŞK ÖLÇER ❤️</button>
+        </div>
+
+        <div id="albumSection" class="hidden">
+            <hr class="divider">
+            <h3>Bizim Albümümüz 📸</h3>
+            <p class="sub-text">Gülüşünü dünyalara değişmeyeceğim tek insan...</p>
+            
+            <div class="gallery">
+                <div class="photo-card">
+                    <img src="resimler/image.jpg" alt="Ecrin">
+                </div>
+                <div class="love-text-card">
+                    <p>"Seninle geçen her saniye, hayatımın en güzel anısına dönüşüyor. İyi ki benimlesin fıstığım..." ✨</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="resimler/image (1).jpg" alt="Ecrin Gülüş">
+                </div>
+                <div class="love-text-card variant-pink">
+                    <p>"Dünyanın en güzel manzarası nedir diye sorsalar, hiç düşünmeden senin bu içten gülüşün derim. Yüzün hep gülsün güzelimm. ❤️"</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="resimler/image (2).jpg" alt="Ecrin Ayna">
+                </div>
+                <div class="love-text-card">
+                    <p>"Her halini, her bakışını ayrı seviyorum. Hayatımın merkezinde, kalbimin en derin yerindesin." 💖</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="resimler/image (3).jpg" alt="Ecrin Stil">
+                </div>
+                <div class="love-text-card variant-pink">
+                    <p>"Yanımda olduğun her an bana huzur veriyorsun. Seninle yürümek, seninle her şeyi paylaşmak çok güzel." 🥰</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="resimler/image (4).jpg" alt="Ecrin Şık">
+                </div>
+                <div class="love-text-card">
+                    <p>"Gelecekte bu albüme ekleyeceğimiz daha yüzlerce harika anımız olacak. Seni çok ama çok seviyorum aşkım! 🌹❤️"</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

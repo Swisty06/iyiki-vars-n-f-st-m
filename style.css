@@ -1,0 +1,260 @@
+/* Genel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #ffe4e1;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+/* Ana Kutu (Container) */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 107, 129, 0.15);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    transition: all 0.5s ease;
+    z-index: 10;
+}
+
+/* Genişleyen Albüm Modu */
+.container.expanded {
+    max-width: 800px;
+    margin-top: 80px;
+}
+
+h1 {
+    color: #ff4757;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+/* İlk Ekran Butonları ve Güvenli Mesafe */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    height: 60px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#btn-cok {
+    background: #ff4757;
+    color: white;
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.3);
+    z-index: 2;
+}
+
+#btn-cok:hover {
+    transform: scale(1.05);
+}
+
+#btn-az {
+    background: #7f8c8d;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+/* --- AŞK ÖLÇER PENCERESİ TASARIMI --- */
+.meter-instruction {
+    font-size: 1.3rem;
+    color: #ff4757;
+    margin-bottom: 20px;
+}
+
+.meter-heart-wrapper {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dinamik Olarak Büyüyen Kalp */
+.meter-heart {
+    font-size: 5.5rem;
+    color: #ff4757;
+    transition: transform 0.08s linear;
+    transform: scale(1);
+    filter: drop-shadow(0 5px 15px rgba(255, 71, 87, 0.3));
+}
+
+/* Kalbin İçindeki Yüzde */
+.meter-percent {
+    position: absolute;
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: white;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+.meter-status {
+    font-size: 1rem;
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 25px;
+    height: 24px;
+}
+
+/* Basılı Tutulacak Özel Buton */
+#btn-hold {
+    background: linear-gradient(135deg, #ff6b81, #ff4757);
+    color: white;
+    padding: 15px 45px;
+    font-size: 1.3rem;
+    box-shadow: 0 8px 20px rgba(255, 71, 87, 0.4);
+    width: 100%;
+    max-width: 320px;
+}
+
+#btn-hold:active {
+    transform: scale(0.96);
+}
+
+/* --- ALBÜM VE GALERİ ALANI --- */
+.divider {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(255, 71, 87, 0.4), rgba(0, 0, 0, 0));
+    margin: 30px 0;
+}
+
+h3 {
+    color: #ff4757;
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+.sub-text {
+    font-size: 0.95rem;
+    color: #7f8c8d;
+    margin-bottom: 25px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    border: 1px solid #ffe4e1;
+    width: 100%;
+    max-width: 450px;
+    transform: rotate(-1deg);
+    transition: transform 0.3s ease;
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo-card:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.photo-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.love-text-card {
+    background: #fff0f2;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #ff4757;
+    width: 100%;
+    max-width: 450px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.05);
+}
+
+.love-text-card.variant-pink {
+    background: #fef0ff;
+    border-left-color: #d946ef;
+}
+
+.love-text-card p {
+    font-size: 1rem;
+    color: #4a4a4a;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+/* Sınıfsal Gizleme */
+.hidden {
+    display: none !important;
+}
+
+/* Arka Plan Uçan Kalpler */
+.hearts-container {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 1; overflow: hidden;
+}
+
+.heart {
+    position: absolute; color: #ff6b81; font-size: 1.5rem;
+    animation: ucur infinite linear; opacity: 0.8;
+}
+
+@keyframes ucur {
+    0% { transform: translateY(100vh) scale(0); opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1.3); opacity: 0; }
+}
+
+/* Üstten Akan Şerit */
+.marquee-container {
+    background: #ff6b81; color: white; padding: 12px 0; font-size: 1.2rem;
+    font-weight: bold; overflow: hidden; white-space: nowrap;
+    position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.marquee-text {
+    display: inline-block; animation: akis 15s linear infinite; padding-left: 100%;
+}
+
+@keyframes akis {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+}
